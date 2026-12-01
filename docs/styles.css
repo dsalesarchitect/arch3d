@@ -1532,6 +1532,66 @@ code {
 }
 
 /* Call To Action Banner */
+.sponsor-list {
+  max-width: 920px;
+  margin: 36px auto 0;
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+
+.sponsor-list-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 20px 24px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.sponsor-list-row:last-child {
+  border-bottom: none;
+}
+
+.sponsor-list-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.sponsor-list-title {
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin: 0 0 4px 0;
+}
+
+.sponsor-list-desc {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  margin: 0;
+  line-height: 1.5;
+}
+
+.sponsor-list-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+@media (max-width: 720px) {
+  .sponsor-list-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+  }
+  .sponsor-list-actions {
+    width: 100%;
+    flex-wrap: wrap;
+  }
+}
+
 .cta-banner {
   background: var(--bg-card);
   border: 1px solid var(--border-subtle);
@@ -1541,7 +1601,67 @@ code {
   box-shadow: var(--shadow-md);
 }
 
-[data-theme="dark"] .cta-banner {
+[data-theme="dark"] .sponsor-list {
+  max-width: 920px;
+  margin: 36px auto 0;
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+
+.sponsor-list-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 20px 24px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.sponsor-list-row:last-child {
+  border-bottom: none;
+}
+
+.sponsor-list-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.sponsor-list-title {
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin: 0 0 4px 0;
+}
+
+.sponsor-list-desc {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  margin: 0;
+  line-height: 1.5;
+}
+
+.sponsor-list-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+@media (max-width: 720px) {
+  .sponsor-list-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+  }
+  .sponsor-list-actions {
+    width: 100%;
+    flex-wrap: wrap;
+  }
+}
+
+.cta-banner {
   background: linear-gradient(135deg, rgba(37, 99, 235, 0.10) 0%, rgba(17, 24, 39, 0.85) 100%);
   border: 1px solid rgba(37, 99, 235, 0.3);
   box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
