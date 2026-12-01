@@ -50,6 +50,17 @@
 
 ---
 
+## Download (v0.2.0)
+
+| Platform | Installer / Link | Notes |
+| --- | --- | --- |
+| **Windows 11 / 10 (64-bit)** | [Arch3D-0.2.0-x64.msi](https://github.com/dsalesarchitect/arch3d/releases/download/v0.2.0/Arch3D-0.2.0-x64.msi) · [Portable .zip](https://github.com/dsalesarchitect/arch3d/releases/download/v0.2.0/Arch3D-0.2.0-x64.zip) | Standard Windows 11/10 installer |
+| **Linux (x64)** | [Arch3D-0.2.0-linux-x64.deb](https://github.com/dsalesarchitect/arch3d/releases/download/v0.2.0/Arch3D-0.2.0-linux-x64.deb) · [.tar.gz](https://github.com/dsalesarchitect/arch3d/releases/download/v0.2.0/Arch3D-0.2.0-linux-x64.tar.gz) | Ubuntu / Debian & generic Linux |
+| **macOS (Universal)** | [Arch3D-0.2.0-macos-universal.dmg](https://github.com/dsalesarchitect/arch3d/releases/download/v0.2.0/Arch3D-0.2.0-macos-universal.dmg) | Apple Silicon (`arm64`) + Intel (`x86_64`) |
+| **Web Studio (No Install)** | [Launch in Browser](https://dsalesarchitect.github.io/arch3d/app.html) | Runs directly in Chrome / Edge / Firefox |
+
+---
+
 ## Highlights
 
 Arch3D offers a streamlined, developer-friendly architectural and structural modeler that delivers the core power of modern BIM authoring with the speed, memory safety, and simplicity of Rust.
