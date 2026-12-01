@@ -24,7 +24,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,300;0,400;0,500;1,400&family=Host+Grotesk:ital,wght@0,300..800;1,300..800&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="styles.css?v=20261202b">
+  <link rel="stylesheet" href="styles.css?v=20261202c">
 </head>
 <body>
 
@@ -910,7 +910,7 @@
         <p class="cta-desc">
           Arch3D is open-source software licensed under the GNU General Public License v3.0 or later (GPL-3.0-or-later) with the Arch3D Commercial Plugin Exception. Download the portable standalone binary for Windows or compile from source with standard Cargo.
         </p>
-        <p style="font-size: 0.88rem; color: #fbbf24; margin-top: -10px; margin-bottom: 22px;">
+        <p class="cta-alpha-note">
           ⚠️ <strong>Note:</strong> Arch3D is in active development stage and is not ready for production construction drawings or contract documents.
         </p>
 
@@ -947,25 +947,25 @@
             </a>
           </div>
         </div>
-        <p style="font-size: 0.84rem; color: #94a3b8; margin-bottom: 18px;">
+        <p class="cta-support-note">
           Supports <strong>Windows 11 &amp; Windows 10 (64-bit)</strong>, <strong>Linux x64</strong> (<code>.deb</code> / <code>.tar.gz</code>), and <strong>macOS Universal</strong> (Apple Silicon &amp; Intel <code>.dmg</code>).
         </p>
 
         <!-- Windows Defender / SmartScreen Notice -->
-        <div style="background: rgba(30, 41, 59, 0.85); border: 1px solid rgba(59, 130, 246, 0.35); border-radius: 10px; padding: 16px 20px; margin: 18px auto 0 auto; max-width: 720px; text-align: left; font-size: 0.86rem; color: #cbd5e1; line-height: 1.55;">
+        <div class="smartscreen-notice">
           <div style="display: flex; align-items: flex-start; gap: 12px;">
-            <div style="background: rgba(59, 130, 246, 0.15); border-radius: 8px; width: 34px; height: 34px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; font-size: 1.15rem;">
+            <div style="background: rgba(59, 130, 246, 0.14); border-radius: 8px; width: 34px; height: 34px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; font-size: 1.15rem;">
               🛡️
             </div>
             <div>
-              <div style="color: #60a5fa; font-weight: 700; font-size: 0.92rem; margin-bottom: 4px;">
+              <div class="smartscreen-notice-title">
                 Windows Defender / SmartScreen Notice
               </div>
               <p style="margin: 0 0 8px 0;">
                 As a newly released open-source project under active development, Arch3D installers and binaries are <strong>not yet digitally signed with an expensive Microsoft EV certificate</strong>. When installing or running on Windows, Microsoft Defender SmartScreen may display: <em>"Windows protected your PC — Microsoft Defender SmartScreen prevented an unrecognized app from starting"</em>. This is normal for new open-source software.
               </p>
-              <p style="margin: 0; color: #94a3b8;">
-                👉 <strong>How to install:</strong> Click <strong style="color: #f1f5f9;">"More info"</strong>, then click <strong style="color: #f1f5f9;">"Run anyway"</strong>. Arch3D is 100% open-source (GPL-3.0-or-later), contains zero telemetry, and its full source code is publicly auditable on GitHub.
+              <p class="smartscreen-notice-tip">
+                👉 <strong>How to install:</strong> Click <strong>"More info"</strong>, then click <strong>"Run anyway"</strong>. Arch3D is 100% open-source (GPL-3.0-or-later), contains zero telemetry, and its full source code is publicly auditable on GitHub.
               </p>
             </div>
           </div>
