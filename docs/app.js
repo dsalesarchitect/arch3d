@@ -21,6 +21,18 @@
       if (themeToggleBtn) themeToggleBtn.innerHTML = moonIcon;
     }
     localStorage.setItem('arch3d-theme', theme);
+    const themeParam = theme === 'dark' ? 'dark' : 'light';
+    const appIframe = document.getElementById('appIframe');
+    if (appIframe) {
+      const targetSrc = `app.html?embed=1&theme=${themeParam}`;
+      if (appIframe.getAttribute('src') !== targetSrc) {
+        appIframe.src = targetSrc;
+      }
+    }
+    const fullWindowBtn = document.getElementById('fullWindowBtn');
+    if (fullWindowBtn) {
+      fullWindowBtn.href = `app.html?theme=${themeParam}`;
+    }
   }
 
   setTheme(currentTheme);
