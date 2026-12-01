@@ -83,27 +83,9 @@
     </div>
   </header>
 
-  <!-- Hero Section (Onda Split Asymmetrical Layout) -->
+  <!-- Hero Section (Clean Simplified Layout) -->
   <section class="hero-onda-section" id="heroSection">
-    <!-- Onda Interactive Violet Pixel Silk Wave Background -->
-    <div class="hero-silk-bg" aria-hidden="true">
-      <canvas id="silkCanvas" class="hero-silk-canvas"></canvas>
-      <div class="hero-silk-fade"></div>
-    </div>
-
     <div class="hero-onda-container">
-      <!-- Top Technical Meta Bar -->
-      <div class="hero-onda-top">
-        <div class="hero-meta-left">
-          <p>FREE OPEN-SOURCE BIM STUDIO</p>
-          <p>PHILIPPINES, SINCE 2026</p>
-        </div>
-        <div class="hero-meta-right">
-          <span class="hero-meta-bullet">■</span>
-          <p>NATIVE 64-BIT CLEAN-ROOM RUST CAD ENGINE</p>
-        </div>
-      </div>
-
       <!-- Main Asymmetrical Split Grid -->
       <div class="hero-onda-body">
         <!-- Left Column: Big Headline -->
@@ -121,16 +103,11 @@
           </div>
         </div>
 
-        <!-- Right Column: Paragraph + Black Pill Actions -->
+        <!-- Right Column: Concise Summary + Pill Actions -->
         <div class="hero-onda-info-box">
           <p class="hero-onda-desc">
-            Arch3D is a fast, lightweight BIM authoring platform powered by a pure Rust engine and hardware-accelerated OpenGL 3D viewports at 1:1 millimetre scale. Built from clean-room open specifications without reverse engineering or proprietary lock-in. Free to use with optional modular plugins planned for advanced workflows.
+            Fast, lightweight 64-bit BIM authoring in pure Rust with hardware-accelerated 3D viewports at 1:1 millimetre scale.
           </p>
-
-          <div class="hero-notice-pill">
-            <span class="notice-badge">PREVIEW</span>
-            <span>Tailored for testing, research, and openBIM modeling experimentation.</span>
-          </div>
 
           <div class="hero-onda-actions">
             <a href="app.html" class="pill-btn pill-btn-black">
@@ -148,13 +125,21 @@
                 <line x1="12" y1="15" x2="12" y2="3"></line>
               </svg>
             </a>
-            <a href="https://github.com/dsalesarchitect/arch3d/releases/latest" data-installer="deb" class="pill-btn pill-btn-outline" title="Linux native installer is currently in development">
+            <a href="https://github.com/dsalesarchitect/arch3d/releases/latest" data-installer="deb" class="pill-btn pill-btn-outline" title="Download Arch3D for Linux (.deb)">
               <span>Linux (.deb)</span>
-              <span style="font-size: 0.72em; padding: 1px 6px; border-radius: 999px; background: rgba(245, 158, 11, 0.16); color: #f59e0b; border: 1px solid rgba(245, 158, 11, 0.35); font-weight: 600;">In Development</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
             </a>
-            <a href="https://github.com/dsalesarchitect/arch3d/releases/latest" data-installer="dmg" class="pill-btn pill-btn-outline" title="macOS native installer is currently in development">
+            <a href="https://github.com/dsalesarchitect/arch3d/releases/latest" data-installer="dmg" class="pill-btn pill-btn-outline" title="Download Arch3D Universal Installer for macOS (.dmg)">
               <span>macOS (.dmg)</span>
-              <span style="font-size: 0.72em; padding: 1px 6px; border-radius: 999px; background: rgba(245, 158, 11, 0.16); color: #f59e0b; border: 1px solid rgba(245, 158, 11, 0.35); font-weight: 600;">In Development</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
             </a>
             <a href="#support" class="pill-btn pill-btn-outline">
               <span>Support Development</span>
@@ -626,9 +611,9 @@
             <div class="status-item-card">
               <div class="status-item-header">
                 <span class="status-item-name">Native macOS &amp; Linux Desktop Builds</span>
-                <span class="status-badge progress">In Progress</span>
+                <span class="status-badge live">Available</span>
               </div>
-              <p class="status-item-desc">Windows x64 and WebAssembly (in-browser) are fully operational. Automated cross-compilation pipeline for native macOS (Apple Silicon/Intel) and Linux (.deb / AppImage) is currently undergoing CI verification.</p>
+              <p class="status-item-desc">Windows x64 (.msi / .zip), Linux x64 (.deb / .tar.gz), macOS Universal (.dmg for Apple Silicon &amp; Intel), and WebAssembly (in-browser) are all live in Arch3D v0.2.0.</p>
             </div>
 
             <div class="status-item-card">
@@ -966,13 +951,21 @@
             </svg>
             Windows (.msi / .zip)
           </a>
-          <a href="https://github.com/dsalesarchitect/arch3d/releases/latest" data-installer="deb" class="btn btn-secondary" style="padding: 12px 22px;" title="Linux native installer is currently in development">
+          <a href="https://github.com/dsalesarchitect/arch3d/releases/latest" data-installer="deb" class="btn btn-secondary" style="padding: 12px 22px;" title="Download Arch3D for Linux (.deb / .tar.gz)">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 6px;">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="7 10 12 15 17 10"></polyline>
+              <line x1="12" y1="15" x2="12" y2="3"></line>
+            </svg>
             Linux (.deb / .tar.gz)
-            <span style="margin-left: 6px; font-size: 0.74em; padding: 2px 7px; border-radius: 999px; background: rgba(245, 158, 11, 0.16); color: #f59e0b; border: 1px solid rgba(245, 158, 11, 0.35); font-weight: 600;">In Development</span>
           </a>
-          <a href="https://github.com/dsalesarchitect/arch3d/releases/latest" data-installer="dmg" class="btn btn-secondary" style="padding: 12px 22px;" title="macOS native installer is currently in development">
+          <a href="https://github.com/dsalesarchitect/arch3d/releases/latest" data-installer="dmg" class="btn btn-secondary" style="padding: 12px 22px;" title="Download Arch3D Universal Installer for macOS (.dmg)">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 6px;">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="7 10 12 15 17 10"></polyline>
+              <line x1="12" y1="15" x2="12" y2="3"></line>
+            </svg>
             macOS (.dmg)
-            <span style="margin-left: 6px; font-size: 0.74em; padding: 2px 7px; border-radius: 999px; background: rgba(245, 158, 11, 0.16); color: #f59e0b; border: 1px solid rgba(245, 158, 11, 0.35); font-weight: 600;">In Development</span>
           </a>
           <a href="https://github.com/dsalesarchitect/arch3d" target="_blank" rel="noopener" class="btn btn-secondary" style="padding: 12px 22px;">
             View on GitHub
