@@ -313,7 +313,7 @@ code {
 .hero, .hero-onda-section {
   position: relative;
   overflow: hidden;
-  padding: 56px 0 48px;
+  padding: 104px 0 48px;
   display: flex;
   flex-direction: column;
   border-bottom: none !important;
@@ -424,9 +424,9 @@ code {
 /* Main Split Grid (Title on left, Description & Pills on right) */
 .hero-onda-body {
   display: grid;
-  grid-template-columns: 1.15fr 0.85fr;
-  align-items: flex-end;
-  gap: 56px;
+  grid-template-columns: 1.05fr 0.95fr;
+  align-items: center;
+  gap: 40px;
   margin-top: auto;
   padding-bottom: 24px;
 }
@@ -478,7 +478,7 @@ code {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  max-width: 520px;
+  max-width: 580px;
 }
 
 .hero-onda-desc {
